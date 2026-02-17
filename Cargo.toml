@@ -8,7 +8,7 @@ repository = "https://github.com/cybrly/wifiscan"
 homepage = "https://github.com/cybrly/wifiscan"
 readme = "README.md"
 authors = ["cybrly"]
-keywords = ["wifi", "wireless", "scanner", "monitor-mode", "802.11"]
+keywords = ["wifi", "wireless", "scanner", "monitor-mode", "security"]
 categories = ["command-line-utilities", "network-programming"]
 exclude = ["rtl8812au/", "handshakes/", "*.pcap", "*.log"]
 
