@@ -1,0 +1,10 @@
+/target
+rtl8812au/
+handshakes/
+*.pcap
+wifiscan_debug.log
+wifiscan_export.csv
+wifiscan_export.json
+wifiscan_probes.csv
+wifiscan_pmkids.22000
+wifiscan_wigle.csv
